@@ -1,0 +1,64 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+  background: white;
+}
+canvas {
+  border: 1px solid #d3d3d3;
+  background-color: #f1f1f1;
+}
+p {
+  color: black;
+  font-family: serif
+}
+h1 {
+  font-weight: bold;
+  text-align: center;
+}
+h2 {
+  text-align: center;
+}
+h3 {
+  text-align: center;
+}
+
+/*This is for the top navigation*/
+.topnav {
+  overflow: hidden;
+  background-color: beige;
+}
+
+.topnav a {
+  float: left;
+  color: brown;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+button:hover {
+  background-color: blanchedalmond;
+}
+
+button {
+  background-color:white
+}
+
+.topnav a:hover {
+  background-color: #FFA07A;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: brown;
+  color: white;
+}
+
+/*this is for images*/
+.center img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%}
+}
